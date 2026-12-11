@@ -1,0 +1,10 @@
+{
+  "name": "Just Rule",
+  "short_name": "Just Rule",
+  "description": "A free strategy game from Miftah Studios: rule a valley fairly.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#241b12",
+  "theme_color": "#241b12",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
