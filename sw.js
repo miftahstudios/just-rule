@@ -2,7 +2,7 @@
 // the cached copy is used only when the network fails (offline play).
 // All Miftah games share one address, so only ever touch caches that start with PREFIX.
 const PREFIX = 'just-rule-';
-const VERSION = `${PREFIX}v1`;
+const VERSION = `${PREFIX}v2`;
 const FILES = ['./', 'index.html', 'icon.svg', 'manifest.webmanifest', 'data/balance.js', 'data/houses.js', 'data/provinces.js', 'src/ai.js', 'src/audio.js', 'src/input.js', 'src/main.js', 'src/map.js', 'src/render.js', 'src/state.js'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => {

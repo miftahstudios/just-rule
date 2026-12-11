@@ -492,6 +492,48 @@ h1,h2,h3,p{margin:0}
   .season-banner{top:6px}.season-banner .sblurb{display:none}
   .season-banner .inner{padding:4px 12px}
 }
+/* Title screen fits its window, so nobody scrolls inside the arcade frame to reach Start. */
+@media (max-height:960px),(max-width:980px){
+  .title-screen{display:flex}
+  .title-inner{margin:auto;width:100%}
+  .title-inner{padding:12px 18px 12px}
+  .title-kicker,.title-line,.title-rule,.title-foot,.house-card .hc-motto,.pick-note{display:none}
+  .title-h1{font-size:clamp(32px,6vh,52px);margin:0 0 2px}
+  .title-sub{font-size:15px}
+  .mode-pick{margin-top:10px}
+  .mode{padding:8px 12px}
+  .pick-head{margin:12px 0 8px;padding-bottom:5px}
+  .house-card{min-height:0;padding:10px 11px;gap:5px}
+  .house-card .hc-blurb{min-height:0}
+  .title-bar{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:12px}
+  .title-bar .pick-bar,.title-bar .title-actions{margin:0}
+  .title-bar .spacer{display:none}
+  .title-bar .pick-bar{order:2}
+}
+@media (max-width:560px){
+  .title-inner{padding:8px 10px}
+  .title-h1{font-size:30px}
+  .title-sub,.pick-sub{display:none}
+  .mode-pick{margin-top:6px}
+  .mode{padding:7px 9px}.mode b{font-size:15px}.mode span{font-size:11.5px;line-height:1.3}
+  .pick-head{margin:8px 0 6px}
+  .house-card,.house-card:last-child{padding:7px 8px 8px;gap:3px}
+  .house-card .hc-blurb{font-size:11px;line-height:1.25;margin-bottom:5px}
+  .title-bar{margin-top:8px;gap:7px}
+  .title-bar .btn{padding:9px 11px !important;font-size:12.5px !important}
+}
+@media (max-height:500px) and (min-width:560px){
+  .title-inner{padding:5px 12px}
+  .title-h1{font-size:24px}
+  .title-sub,.pick-head,.house-card .hc-foot>span:last-child{display:none}
+  .mode-pick{margin:3px auto 6px;max-width:none}
+  .mode{padding:4px 10px}.mode b{font-size:14px}.mode span{margin:0;font-size:11.5px;line-height:1.25}
+  .house-grid{grid-template-columns:repeat(3,1fr);gap:6px}
+  .house-card{padding:5px 9px;gap:1px}
+  .house-card .hc-foot{display:none}
+  .house-card .hc-glyph svg{width:26px !important;height:26px !important}.house-card .hc-glyph{width:26px;height:26px}
+  .title-bar{margin-top:6px}
+}
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.001ms !important;transition-duration:.001ms !important}
 }

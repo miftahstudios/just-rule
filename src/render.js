@@ -1375,6 +1375,7 @@ function renderTitle(app) {
       <div class="mode-pick" role="radiogroup" aria-label="Game length">${Object.values(MODES).map((m) => `<button class="mode ${app.mode === m.id ? 'sel' : ''}" role="radio" aria-checked="${app.mode === m.id}" data-act="pickMode" data-mode="${m.id}"><b>${esc(m.label)}</b><span>${esc(m.blurb)}</span></button>`).join('')}</div>
       <div class="pick-head"><h2>Choose your house</h2><span class="pick-sub">The computer plays the other five, each in its own style.</span></div>
       <div class="house-grid">${cards}</div>
+      <div class="title-bar">
       <div class="pick-bar">
         <div class="pick-note"><b>${esc(HOUSE_BY_ID[app.pick].name)}</b> starts in ${esc(PROVINCE_BY_ID[HOUSE_BY_ID[app.pick].home].name)}. Difficulty: <b>${esc(HOUSE_BY_ID[app.pick].difficulty || 'Medium')}</b>. “${esc(HOUSE_BY_ID[app.pick].motto)}”</div>
         <div class="spacer"></div>
@@ -1383,6 +1384,7 @@ function renderTitle(app) {
       <div class="title-actions">
         ${saved ? '<button class="btn" data-act="continueCampaign">Continue saved game</button>' : ''}
         <button class="btn ghost" style="color:#4c3d2a;border-color:#a4885a;background:rgba(255,255,255,.35)" data-act="openHelp">How to play</button>
+      </div>
       </div>
       <div class="title-foot">One turn is one season: Spring, Summer, Autumn, Winter.<br>Soldiers cost less in Spring. Autumn brings the harvest and taxes. No one may attack in Winter.</div>
     </div>
